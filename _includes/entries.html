@@ -1,0 +1,7 @@
+{% for post in site.posts limit:include.count %}
+<a class="row published" href="{{ post.url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time><strong>{{ post.title | escape }}</strong><span aria-hidden="true">→</span></a>
+{% endfor %}
+{% assign ready = site.posts | where: "title", "Smoothness in Deep Learning: Wrong Predictions, Right Advice?" %}
+{% if ready.size == 0 %}
+<div class="row"><span class="pending">In preparation</span><strong>Smoothness in Deep Learning: Wrong Predictions, Right Advice?</strong></div>
+{% endif %}

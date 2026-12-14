@@ -1,0 +1,15 @@
+title: SN0VVF0X
+url: https://sn0vvf0x.github.io
+github_url: https://github.com/SN0VVF0X
+permalink: /blog/:title/
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
